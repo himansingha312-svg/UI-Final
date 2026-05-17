@@ -1,0 +1,161 @@
+.truck-container{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(350px,1fr));
+
+gap:30px;
+
+padding:50px;
+}
+
+.truck-card{
+
+background:
+rgba(0,0,0,0.45);
+
+backdrop-filter:blur(10px);
+
+border:1px solid
+rgba(255,255,255,0.25);
+
+border-radius:22px;
+
+padding:30px;
+
+transition:
+transform 0.4s ease,
+box-shadow 0.4s ease,
+border 0.4s ease;
+
+animation:fadeUp 0.7s ease;
+
+position:relative;
+
+overflow:hidden;
+}
+
+/* glowing hover */
+
+.truck-card:hover{
+
+transform:
+translateY(-10px)
+scale(1.02);
+
+box-shadow:
+0 15px 40px rgba(0,0,0,0.45);
+
+border:1px solid #f59e0b;
+}
+
+/* animated light effect */
+
+.truck-card::before{
+
+content:'';
+
+position:absolute;
+
+top:-100%;
+
+left:-100%;
+
+width:250%;
+
+height:250%;
+
+background:
+linear-gradient(
+120deg,
+transparent,
+rgba(255,255,255,0.08),
+transparent
+);
+
+transform:rotate(25deg);
+
+transition:0.8s;
+}
+
+.truck-card:hover::before{
+
+top:100%;
+left:100%;
+}
+
+/* card title */
+
+.truck-card h2{
+
+font-size:42px;
+
+margin-bottom:20px;
+
+color:white;
+}
+
+/* text */
+
+.truck-card p{
+
+font-size:22px;
+
+margin:18px 0;
+
+color:#f3f4f6;
+}
+
+/* button */
+
+.book-btn{
+
+display:inline-block;
+
+margin-top:20px;
+
+padding:14px 28px;
+
+background:#f59e0b;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:12px;
+
+font-weight:700;
+
+transition:0.3s;
+}
+
+.book-btn:hover{
+
+background:#d97706;
+
+transform:scale(1.05);
+}
+
+/* animation */
+
+@keyframes fadeUp{
+
+0%{
+
+opacity:0;
+
+transform:
+translateY(40px)
+scale(0.95);
+}
+
+100%{
+
+opacity:1;
+
+transform:
+translateY(0)
+scale(1);
+}
+}

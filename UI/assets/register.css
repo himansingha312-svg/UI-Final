@@ -1,0 +1,103 @@
+/* LOGOUT BUTTON */
+
+.btn-logout {
+    background: #d3973c;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+
+    transition: all 0.3s ease;
+}
+
+/* HOVER */
+.btn-logout:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 10px 20px rgba(255,165,0,0.4);
+}
+
+/* CLICK */
+.btn-logout:active {
+    transform: scale(0.95);
+}
+/* HOME BUTTON */
+
+.home-link {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    position: relative;
+    transition: 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.home-link:hover {
+    color: orange;
+    transform: translateY(-2px);
+}
+
+/* UNDERLINE ANIMATION */
+.home-link::after {
+    content: "";
+    position: absolute;
+
+    left: 0;
+    bottom: -5px;
+
+    width: 0%;
+    height: 2px;
+
+    background: orange;
+
+    transition: width 0.3s ease;
+}
+
+/* SHOW UNDERLINE */
+.home-link:hover::after {
+    width: 100%;
+}
+/* TRUCK TYPE DROPDOWN FIX */
+
+.form-group select {
+
+    width: 100%;
+
+    padding: 14px 16px;
+
+    border: 1px solid #d1d5db;
+
+    border-radius: 12px;
+
+    font-size: 16px;
+
+    background: #f8fafc;
+
+    outline: none;
+
+    transition: 0.3s ease;
+
+    appearance: none;
+
+    -webkit-appearance: none;
+
+    -moz-appearance: none;
+
+    box-sizing: border-box;
+}
+
+/* HOVER */
+
+.form-group select:hover {
+    border-color: orange;
+}
+
+/* FOCUS */
+
+.form-group select:focus {
+
+    border-color: orange;
+
+    box-shadow: 0 0 10px rgba(255,165,0,0.3);
+}

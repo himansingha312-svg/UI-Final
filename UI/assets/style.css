@@ -1,0 +1,181 @@
+/* Matching the dark theme from Admin Dashboard-export.png and Auth UI */
+:root {
+    --primary-orange: #f39c12;
+    --dark-bg: #1c252e;
+    --sidebar-bg: #242e3a;
+    --light-gray: #f8f9fa;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body { font-family: 'Inter', sans-serif; background-color: var(--light-gray); margin: 0; line-height: 1.6; }
+
+/* Navigation */
+.navbar { 
+    background: var(--dark-bg); 
+    color: white; 
+    padding: 1rem 5%; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.logo { color: var(--primary-orange); font-weight: bold; font-size: 1.5rem; }
+.nav-links { display: flex; gap: 20px; align-items: center; }
+.nav-links a { color: white; text-decoration: none; }
+.nav-links a:hover { color: var(--primary-orange); }
+
+/* Buttons */
+.btn-primary { background: var(--primary-orange); border: none; color: white; padding: 10px 25px; border-radius: 8px; cursor: pointer; font-weight: 600; }
+.btn-primary:hover { background: #e67e22; }
+.btn-dark { background: var(--dark-bg); color: white; border: none; border-radius: 8px; padding: 10px 25px; cursor: pointer; font-weight: 600; }
+.btn-dark:hover { background: #1a1f27; }
+
+/* Dashboard Cards */
+.stat-card { background: white; border-radius: 12px; padding: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+.stat-card .trend { color: #27ae60; font-size: 0.8rem; }
+
+/* Payment UI */
+.payment-summary { background: var(--dark-bg); color: white; border-radius: 15px; padding: 30px; }
+.payment-summary hr { border: none; border-top: 1px solid rgba(255,255,255,0.2); margin: 15px 0; }
+.payment-summary .row { display: flex; justify-content: space-between; margin: 10px 0; }
+
+/* Form Controls */
+.form-control { 
+    width: 100%; 
+    padding: 12px; 
+    margin: 10px 0; 
+    border: 1px solid #ddd; 
+    border-radius: 8px; 
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+}
+.form-control:focus { outline: none; border-color: var(--primary-orange); box-shadow: 0 0 5px rgba(243,156,18,0.3); }
+
+/* Hero Section */
+.hero { padding: 100px 5%; color: white; text-align: left; }
+.hero h1 { font-size: 3.5rem; margin-bottom: 10px; }
+.hero h2 { font-size: 3rem; color: var(--primary-orange); text-decoration: underline; }
+
+/* Services */
+.services { padding: 80px 5%; text-align: center; background-color: #fff; }
+.services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+.service-card { padding: 40px; border: 1px solid #eee; border-radius: 15px; text-align: left; box-shadow: 0 10px 30px rgba(0,0,0,0.03); transition: transform 0.3s; }
+.service-card:hover { transform: translateY(-5px); }
+
+/* Footer */
+footer { background: #1c252e; color: white; padding: 80px 5% 40px; font-size: 0.9rem; }
+
+/* Utilities */
+.w-100 { width: 100%; }
+.container { padding: 40px 5%; max-width: 1200px; margin: 0 auto; }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .services-grid { grid-template-columns: 1fr; }
+    .auth-card { flex-direction: column; }
+    .navbar { flex-direction: column; gap: 15px; }
+    .nav-links { flex-direction: column; width: 100%; }
+}
+<!--Animation-->
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    background: #111827;
+}
+
+/* LOGO ANIMATION */
+.logo img {
+    height: 75px;
+    width: auto;
+
+    animation: floatLogo 3s ease-in-out infinite;
+    transition: 0.3s ease;
+}
+
+.logo img:hover {
+    transform: scale(1.08);
+}
+
+/* NAV LINKS */
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 30px;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.nav-links a:hover {
+    color: orange;
+    transform: translateY(-3px);
+}
+
+/* UNDERLINE ANIMATION */
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+
+    width: 0%;
+    height: 2px;
+
+    background: orange;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* WELCOME TEXT */
+.welcome-text {
+    color: white;
+    margin-left: 30px;
+    animation: fadeIn 1.5s ease;
+}
+
+/* BUTTON ANIMATION */
+.btn-dark,
+.btn-primary {
+    transition: 0.3s ease;
+}
+
+.btn-dark:hover,
+.btn-primary:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255,165,0,0.6);
+}
+
+/* FLOAT LOGO */
+@keyframes floatLogo {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-5px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+/* FADE TEXT */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
